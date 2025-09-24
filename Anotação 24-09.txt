@@ -1,0 +1,10 @@
+Testes Unitários: Fundamentais para garantir que nosso código esteja funcionando. Nesse tipo de teste, isolamos pequenos trechos de códigos para fazermos o teste.
+
+Test-Renderer: Biblioteca que podemos renderizar os componentes em ambientes de teste.
+
+Comandos:
+npx create-expo-app@latest --template
+
+npm install react@19.1.1 react-test-renderer@19.1.1
+
+npm install --save-dev jest jest-expo @testing-library/react-native @testing-library/jest-native
